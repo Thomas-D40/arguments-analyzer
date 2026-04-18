@@ -1,0 +1,66 @@
+{
+  "app": {
+    "title": "Veritas",
+    "tagline": "Evidence over assertion."
+  },
+  "form": {
+    "placeholder": "Enter an argument to analyze…",
+    "submit": "Analyze",
+    "submitting": "Analyzing…",
+    "mode_label": "Analysis mode",
+    "mode_simple": "Simple",
+    "mode_medium": "Balanced",
+    "mode_hard": "In-depth",
+    "mode_simple_desc": "Fast. Abstracts only, no full-text retrieval.",
+    "mode_medium_desc": "Balanced. Top 3 sources analyzed with full text.",
+    "mode_hard_desc": "In-depth. Top 6 sources analyzed with full text.",
+    "validation_too_short": "The argument must be at least 10 characters."
+  },
+  "result": {
+    "reliability_title": "Estimated reliability",
+    "balance_title": "Evidence balance",
+    "pros_title": "Supporting evidence",
+    "cons_title": "Contradicting evidence",
+    "sources_title": "Sources used",
+    "adversarial_used": "Adversarial queries active",
+    "adversarial_not_used": "Adversarial queries filtered",
+    "no_pros": "No supporting evidence found.",
+    "no_cons": "No contradicting evidence found."
+  },
+  "sources": {
+    "total": "Total",
+    "academic": "Academic",
+    "news": "News",
+    "fact_check": "Fact-check",
+    "statistical": "Statistical",
+    "full_text": "Full text",
+    "abstract_only": "Abstract only"
+  },
+  "errors": {
+    "network": "Unable to reach the analysis service. Check your connection.",
+    "auth": "API key rejected. Check your configuration.",
+    "validation": "The argument is too short. Please write at least 10 characters.",
+    "rate_limit": "Too many requests. Please wait before retrying.",
+    "unknown": "An error occurred. Please try again."
+  },
+  "loading": {
+    "messages": [
+      "Searching academic databases…",
+      "Generating adversarial queries…",
+      "Filtering relevant sources…",
+      "Extracting supporting evidence…",
+      "Extracting contradicting evidence…",
+      "Computing evidence balance…"
+    ]
+  },
+  "badges": {
+    "academic": "Academic",
+    "news": "News",
+    "fact_check": "Fact-check",
+    "statistical": "Statistical",
+    "unknown": "Unknown",
+    "full_text": "Full text",
+    "abstract": "Abstract",
+    "snippet": "Snippet"
+  }
+}

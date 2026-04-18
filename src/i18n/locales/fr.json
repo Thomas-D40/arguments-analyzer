@@ -1,0 +1,66 @@
+{
+  "app": {
+    "title": "Veritas",
+    "tagline": "Les preuves avant les affirmations."
+  },
+  "form": {
+    "placeholder": "Entrez un argument à analyser…",
+    "submit": "Analyser",
+    "submitting": "Analyse en cours…",
+    "mode_label": "Mode d'analyse",
+    "mode_simple": "Simple",
+    "mode_medium": "Équilibré",
+    "mode_hard": "Approfondi",
+    "mode_simple_desc": "Rapide. Résumés uniquement, sans récupération du texte intégral.",
+    "mode_medium_desc": "Équilibré. Les 3 meilleures sources analysées en texte intégral.",
+    "mode_hard_desc": "Approfondi. Les 6 meilleures sources analysées en texte intégral.",
+    "validation_too_short": "L'argument doit contenir au moins 10 caractères."
+  },
+  "result": {
+    "reliability_title": "Fiabilité estimée",
+    "balance_title": "Équilibre des preuves",
+    "pros_title": "Preuves favorables",
+    "cons_title": "Preuves contradictoires",
+    "sources_title": "Sources utilisées",
+    "adversarial_used": "Requêtes adversariales actives",
+    "adversarial_not_used": "Requêtes adversariales filtrées",
+    "no_pros": "Aucune preuve favorable trouvée.",
+    "no_cons": "Aucune preuve contradictoire trouvée."
+  },
+  "sources": {
+    "total": "Total",
+    "academic": "Académique",
+    "news": "Presse",
+    "fact_check": "Fact-check",
+    "statistical": "Statistique",
+    "full_text": "Texte intégral",
+    "abstract_only": "Résumé uniquement"
+  },
+  "errors": {
+    "network": "Impossible de contacter le service d'analyse. Vérifiez votre connexion.",
+    "auth": "Clé API refusée. Vérifiez votre configuration.",
+    "validation": "L'argument est trop court. Veuillez écrire au moins 10 caractères.",
+    "rate_limit": "Trop de requêtes. Veuillez patienter avant de réessayer.",
+    "unknown": "Une erreur est survenue. Veuillez réessayer."
+  },
+  "loading": {
+    "messages": [
+      "Recherche dans les bases de données académiques…",
+      "Génération des requêtes adversariales…",
+      "Filtrage des sources pertinentes…",
+      "Extraction des preuves favorables…",
+      "Extraction des preuves contradictoires…",
+      "Calcul de l'équilibre des preuves…"
+    ]
+  },
+  "badges": {
+    "academic": "Académique",
+    "news": "Presse",
+    "fact_check": "Fact-check",
+    "statistical": "Statistique",
+    "unknown": "Inconnu",
+    "full_text": "Texte intégral",
+    "abstract": "Résumé",
+    "snippet": "Extrait"
+  }
+}
